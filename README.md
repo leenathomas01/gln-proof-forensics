@@ -70,16 +70,14 @@ Details: [methodology](docs/methodology.md) · [findings, with declaration names
 
 ## Reproduce
 
-Download from [release v0.1.0](https://github.com/leenathomas01/gln-proof-forensics/releases/tag/v0.1.0):
-
-If these links return 404, the release has not been published yet.
+Published on 29 December 2026. Download from [release v0.1.0](https://github.com/leenathomas01/gln-proof-forensics/releases/tag/v0.1.0):
 
 | File | Size | SHA-256 |
 |---|---|---|
 | [gln-dependency-graph.tar](https://github.com/leenathomas01/gln-proof-forensics/releases/download/v0.1.0/gln-dependency-graph.tar) | 154 MB | `564bc1dae8526eff15cf2af63336f0d175245f4923b937a9504a7ca6af735431` |
 | [gln-graph-tools.zip](https://github.com/leenathomas01/gln-proof-forensics/releases/download/v0.1.0/gln-graph-tools.zip) | 21 KB | `aca0f1e4d35a306c1c9b57d166f6a193814aa03d749118c418b5bee918779d0a` |
 
-Needs `g++`, `zstd`, Python 3 and `numpy`, and about 1 GB of disk. From a clone of this repository:
+Needs `g++`, `zstd`, Python 3 and `numpy`, and about 1.3 GB of disk. From a clone of this repository:
 
 ```sh
 curl -LO https://github.com/leenathomas01/gln-proof-forensics/releases/download/v0.1.0/gln-dependency-graph.tar
@@ -90,7 +88,10 @@ g++ -O2 -o trace ../../tools/trace.cpp && ./trace | diff - ../../reports/bottlen
 python3 ../../tools/rh_report.py
 ```
 
-The release files are a frozen snapshot of the first package. The scripts in `tools/` here are the maintained ones. In particular, the snapshot's `rh_report.py` counts some of Lean's own helper declarations as repository code. The graph data is unaffected.
+The release files are a frozen snapshot of the first package. The scripts in `tools/` here are the maintained ones, and differ in two ways:
+
+- **`rh_report.py` is corrected.** The archived copy counts some of Lean's own helper declarations as repository code, so it prints 30,196 declarations in 2,210 files. The correct figures are 17,595 in 530, as reported here. The graph data is unaffected.
+- **More is included.** The sampling, style and validation scripts, and the reports for sampling, similarity, validation, RH and explicit paths, are only in this repository.
 
 The graph records which declaration uses which. It holds no proof terms, so it cannot re-check a proof. Rebuilding it from the export is covered in [methodology](docs/methodology.md#rebuilding-the-graph).
 
