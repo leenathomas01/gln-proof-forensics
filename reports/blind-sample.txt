@@ -1,0 +1,86 @@
+### 1 anchors in Challenge.lean
+riemannZeta 0; _root_.RiemannHypothesis 1; completedRiemannZeta 2; DirichletCharacter 38; LFunction 51; LSeries 5; ModularForm 0; CuspForm 42; WeierstrassCurve 1; Scheme 159; NumberField 1371; HeightOneSpectrum 205; adicCompletion 87; AdeleRing 33; InfinitePlace 96; AlgebraicClosure 561; PadicAlgCl 874; GaloisRep 49; Gal( 419; AbelianVariety 43; haar 7; analyticOrder 0; IsSmooth 8; GeometricallyConnected 11; EtaleCohomology 14; 
+ Counter({'def': 3367, 'structure': 689, 'theorem': 438, 'abbrev': 377, 'instance': 292, 'class': 44, 'lemma': 10, 'inductive': 6}) epsilon 55 choose 64
+own versions: 103 ['MatrixGaloisRep', 'IsGaloisRepTransport', 'IsVariety', 'Curve', 'CurveSheaves', 'IsLFunction', 'HasLFunctions', 'Curve.Arithmetic', 'IsNumberFieldGaloisRepresentation', 'LocalGodementJacquetZeta', 'HasRationalZetaIntegral', 'Curve', 'FullCurve', 'HasLFunctions', 'Frobenii.HasCurves', 'Frobenii.EnoughCurves', 'AllCurves', 'Tower.Curves', 'HasLFunctions', 'IsPartialLFunctionPoleCleared', 'HasMeromorphicLFunction', 'CurveOf', 'CurveOf.sections', 'AbelianVariety', 'AbelianVariety.Simple', 'AbelianVariety.Centre', 'AbelianVariety.EndRank', 'AbelianVariety.CitedProperties', 'CitedAbelianVarietyFacts', 'HasSerreLFunction', 'GaloisRep', 'Variety', 'IsEntireCompletedLFunction', 'GaloisRepresentations', 'IsLFunction', 'IsLFunctionOfCohomology', 'IsLFunction', 'IsLFunctionOfCohomology', 'IsLFunction', 'IsGeometricLGroupGaloisRep']
+
+### 2 RH chain
+files 649 lines 89110 theorems 7277 single-line 866 True-statements 0
+median lines 3 p90 15 max 113
+
+-- GaussianModel.Foundations.RiemannRoch.SheafSections :: sections_le_Γ | lines 5 
+ theorem sections_le_Γ (o : On Ω.Sᶜ (sat F)) : Ω.sections k F ≤ Ω.Γ k (sat F) := (rising_pieces k F).lub_le <| by
+  rintro U ⟨s, _, _, Y, f, r, b, l, h⟩
+  obtain ⟨m, h, l'⟩ := (h.and (eventually_ge_atTop k)).exists
+  rw [Γ, ← sec_widen o l', ← map_le_iff]
+  exact (h l').trans (map_sec_le f r.1 o (by simpa [b] using sat.mono l))
+
+-- GaussianModel.Foundations.RiemannRoch.LagrangeInterpolation :: cod_cuts_le_min | lines 2 
+ theorem cod_cuts_le_min : ∀ᶠ n in 𝓤ₙ, Ω.cod (Ω.cuts d n) ≤ min ((d n).card * Ω.D n) (Ω.s n) + 2 * stageTolerance n := l.mono fun n l => by
+  rw [← min_add_add_right]; exact le_min (Ω.cod_cuts_le l) (by linarith [Ω.cod_anti (Ω.K₀_le_cuts d n), Ω.cod_K₀ n, tolerance_pos₂ n])
+
+-- GaussianModel.Foundations.Slopes.RankDegreeLattice :: le_h0 | lines 5 
+ theorem le_h0 (h : Pair P a b) (hx : P x) (l : a ≤ x) (l' : x ≤ b) (w : ℝ) : d x - d a + w * (r x - r a) ≤ S.h0 a b w := by
+  obtain ⟨C, hC⟩ := S.bounded h.2
+  refine le_csSup ⟨C - d a + |w| * (r b - r a), ?_⟩ ⟨x, ⟨hx, l, l'⟩, rfl⟩
+  rintro _ ⟨y, ⟨hy, l, l'⟩, rfl⟩
+  nlinarith [hC y hy l', S.mono h.1 hy l, S.mono hy h.2 l', le_abs_self w, abs_nonneg w]
+
+-- GaussianModel.Foundations.Cube.Centre.ConstantLengths :: bounded | lines 2 
+ include c in
+theorem bounded : Φ.Bounded (p.elim (zero K) v) := p.rec (bounded_zero Φ) c.covers.bounded
+
+-- GaussianModel.Foundations.Graphs.Boxes.LimitFormula :: formula | lines 16 
+ theorem formula (h : IsProfile ψ) (p' : IsProfile φ') (p : IsProfile φ) : Λ ψ φ' φ = ∫ p, integrand (ell Λ) ψ φ' φ p := by
+  have seq {f : Z → ℝ} (h : IsProfile f) : ∃ g : ℕ → Z → ℝ, (∀ n, IsProfile (g n)) ∧ (∀ n, Continuous (g n)) ∧
+      Tendsto (fun n => Z.dist₁ f (g n)) atTop (𝓝 0) := by
+    choose g p c _ d using fun n : ℕ => h.exists_continuous isOpen_univ (subset_univ _) (ε := 1 / (n + 1)) (by positivity)
+    exact ⟨g, p, c, squeeze_zero (fun _ => dist₁_nonneg) (fun n => (d n).le) tendsto_one_div_add_atTop_nhds_zero_nat⟩
+  obtain ⟨ω, k, c, t⟩ := seq h
+  obtain ⟨χ', q', c', t'⟩ := seq p'
+  obtain ⟨χ, q, c'', t''⟩ := seq p
+  have m : Tendsto (fun n => ∫ σ, χ' n σ) atTop (𝓝 (∫ σ, φ' σ)) := tendsto_iff_dist_tendsto_zero.2
+    (squeeze_zero (fun _ => dist_nonneg) (fun n => (dist_comm ..).trans_le (Flow.abs_integral_sub_le p'.2 (q' n).2)) t')
+  refine sub_eq_zero.1 (abs_nonpos_iff.1 ((g
+
+-- GaussianModel.Foundations.Classes.DirectSums :: right_top | lines 24 
+ @[simp] theorem right_top : (⊤ : L.Sub ι).right κ = ⊤ := pi_top
+@[simp] theorem right_bot : (⊥ : L.Sub ι).right κ = ⊥ := pi_bot
+@[simp] theorem left_top : (⊤ : L.Sub ι).left κ = ⊤ := by simp [left_eq_right]
+@[simp] theorem left_bot : (⊥ : L.Sub ι).left κ = ⊥ := by simp [left_eq_right]
+@[simp] theorem pow_top : (⊤ : L.Sub Unit).pow κ = ⊤ := by simp [pow_eq_right]
+@[simp] theorem pow_bot : (⊥ : L.Sub Unit).pow κ = ⊥ := by simp [pow_eq_right]
+theorem right_inf : (X ⊓ X').right κ = X.right κ ⊓ X'.right κ := pi_inf ..
+theorem right_sup : (X ⊔ X').right κ = X.right κ ⊔ X'.right κ := pi_sup ..
+theorem left_inf : (X ⊓ X').left κ = X.left κ ⊓ X'.left κ := by simp only [left_eq_right, right_inf, reindex_inf]
+theorem left_sup : (X ⊔ X').left κ = X.left κ ⊔ X'.left κ := by simp only [left_eq_right, right_sup, reindex_sup]
+theorem pow_inf : (Q ⊓ Q').pow κ = Q.pow κ ⊓ Q'.pow κ := by simp only [pow_eq_
+
+-- GaussianModel.Foundations.RiemannRoch.LagrangeInterpolation :: count_anti | lines 6 
+ theorem count_anti (l : x ≤ w) (n) : (Ω.P n).count w ≤ (Ω.P n).count x := by have := Ω.D_pos n; unfold Stage.count; gcongr
+theorem seg_union (l : x ≤ w) (n) : Ω.seg w n ∪ Ω.arc w x n = Ω.seg x n := by have := Ω.count_anti l n; ext; simp [seg, arc]; omega
+theorem seg_anti (l : x ≤ w) (n) : Ω.seg w n ⊆ Ω.seg x n := Ω.seg_union l n ▸ Finset.subset_union_left
+theorem arc_subset (n) : Ω.arc w x n ⊆ Ω.seg x n := by intro; simp [seg, arc]
+theorem seg_disjoint (l : v ≤ w) (n) : Disjoint (Ω.seg w n) (Ω.arc v x n) := by
+  have := Ω.count_anti l n; simp [Finset.disjoint_left, seg, arc]; omega
+
+-- GaussianModel.Foundations.Ideles.Defs :: mem_level | lines 3 
+ theorem mem_level {N : ℕ} {x : Idele K} :
+    x ∈ level K N ↔ arch x.1 = 1 ∧ ∀ v, ‖ev v x.1‖ = 1 ∧ ‖ev v x.1 - 1‖ ≤ ‖(N : v.adicCompletion K)‖ := by
+  rw [arch_eq_one_iff]; rfl
+
+-- GaussianModel.Foundations.Classes.Extension :: uniformContinuous_span | lines 5 
+ theorem uniformContinuous_span [UniformSpace T] (φ : T → PartialRankEmbedding (C.span A) L')
+    (const : ∀ {ι : Type} [Finite ι] (X : L.Sub ι), C X → UniformContinuous fun t => φ t X) (gen : ∀ g, UniformContinuous fun t => φ t (A g))
+    (h : C.span A X) : UniformContinuous fun t => φ t X := by
+  simp only [UniformContinuous, tendsto_uniformity_iff_dist_tendsto_zero] at *
+  exact tendsto_dist_span (fun p : T × T => φ p.1) (fun p => φ p.2) const gen h
+
+-- GaussianModel.Foundations.Places.Values :: share_nonneg | lines 6 
+ theorem share_nonneg (F : L.Sheaf ι) (v) : 0 ≤ share F v := sub_nonneg.2 (rk_le_card _)
+theorem share_le_card (F : L.Sheaf ι) (v) : share F v ≤ Nat.card ι := by simp [share]
+theorem share_anti (h : F ≤ G) (v) : share G v ≤ share F v := sub_le_sub_left (rk_mono ((image v).mono h)) _
+@[simp] theorem share_move (g) (F : L.Sheaf ι) : share (move g F) = share F := by ext; simp [share, image_move]
+theorem cork_le_share_apply (F : L.Sheaf ι) (v) : sheafCorank F ≤ share F v := sub_le_sub_left (by simpa using rk_mono (image_le_val v F)) _
+theorem share_map (h : Bdl X) : share ((sheaf X).map f) v = Nat.card κ - rk ((val v X).map f) := by simp [share, h]
+
+Warnings: sorry/axiom in chain 0

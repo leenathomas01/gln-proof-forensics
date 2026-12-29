@@ -1,0 +1,12 @@
+
+## r files 129496 lines 18293864 median 103.0 p10/p90 33.0 232.0 max 13171
+{'comment': 1, 'doc': 0, 'sorry': 0, 'axiom': 0, 'native': 0, 'by': 3305519, 'unsafe': 2, 'grind': 13838, 'aesop': 254, 'simp': 1527175, 'chars': 1173850858, 'over100': 3572282, 'd_theorem': 1150865, 'd_abbrev': 26725, 'd_def': 278986, 'd_structure': 32664, 'd_instance': 17141, 'd_lemma': 48163, 'd_class': 1321, 'd_inductive': 772}
+per 1k lines: simp 83.5 grind 0.76 aesop 0.01 comments+docs 0.00 over100 19.5%
+
+## cmp/sernau files 1599 lines 591564 median 257 p10/p90 63.0 839.0 max 1492
+{'comment': 27624, 'doc': 33929, 'sorry': 0, 'axiom': 0, 'native': 0, 'by': 94154, 'unsafe': 0, 'grind': 4505, 'aesop': 1753, 'simp': 49452, 'chars': 35641741, 'over100': 60, 'd_def': 5457, 'd_theorem': 1572, 'd_lemma': 23761, 'd_abbrev': 1823, 'd_instance': 1427, 'd_structure': 574, 'd_inductive': 12, 'd_class': 259}
+per 1k lines: simp 83.6 grind 7.62 aesop 2.96 comments+docs 104.05 over100 0.0%
+
+## cmp/lcrh files 825 lines 480450 median 560 p10/p90 179.6 1002.4 max 1457
+{'comment': 22286, 'doc': 29546, 'sorry': 2, 'axiom': 0, 'native': 0, 'by': 61911, 'unsafe': 0, 'grind': 1127, 'aesop': 265, 'simp': 26420, 'chars': 28056912, 'over100': 49, 'd_def': 3430, 'd_theorem': 1502, 'd_lemma': 17633, 'd_abbrev': 1413, 'd_instance': 713, 'd_structure': 396, 'd_inductive': 6, 'd_class': 164}
+per 1k lines: simp 55.0 grind 2.35 aesop 0.55 comments+docs 107.88 over100 0.0%

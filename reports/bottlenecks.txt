@@ -1,0 +1,116 @@
+nodes 2314919 edges 179314745 forward-edges 0
+declarations that transitively use seed: 53353; weilBound: 19781
+direct users of seed: GaussianFoundations.instFirstChargedBitModelsExist Maass.HardSubspace₂.MatrixWeightRulesCost.exists_mul_sq_mul_bits_le_one Maass.HardSubspace₂.MatrixWeightRulesCost.instHasCostBitMergeColengthBound
+
+GaussianFoundations.Main.riemann closure=109505 using_seed=4 using_primebound=2 | seed reachable after cutting: RH+primebound=-1 first_world=0 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > GaussianFoundations.Main.riemann[109505] > GaussianFoundations.Join.weilBound[28598] > GaussianFoundations.instFirstChargedBitModelsExist[7581] > GaussianFoundations.Seed.claim[4105]
+
+Results.words closure=1765581 using_seed=51841 using_primebound=18372 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.words[1765581] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.words[1765581] > GaussianFoundations.Join.weilBound[133]
+
+Results.cusp_forms_are_covers closure=1741625 using_seed=51797 using_primebound=18328 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.cusp_forms_are_covers[1741625] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.cusp_forms_are_covers[1741625] > GaussianFoundations.Join.weilBound[133]
+
+Results.ramanujan_selberg closure=1767791 using_seed=51938 using_primebound=18469 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.ramanujan_selberg[1767791] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.ramanujan_selberg[1767791] > GaussianFoundations.Join.weilBound[133]
+
+Results.riemann_hypothesis_standard_and_pairs closure=1763643 using_seed=51995 using_primebound=18526 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.riemann_hypothesis_standard_and_pairs[1763643] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.riemann_hypothesis_standard_and_pairs[1763643] > GaussianFoundations.Join.weilBound[133]
+
+Results.base_change_induction_strong_artin closure=1763643 using_seed=51995 using_primebound=18526 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.base_change_induction_strong_artin[1763643] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.base_change_induction_strong_artin[1763643] > GaussianFoundations.Join.weilBound[133]
+
+Results.purity_and_riemann_hypothesis closure=1750277 using_seed=51857 using_primebound=18388 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.purity_and_riemann_hypothesis[1750277] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.purity_and_riemann_hypothesis[1750277] > GaussianFoundations.Join.weilBound[133]
+
+Results.eigenvalue_one_quarter_implies_artin closure=1768506 using_seed=51950 using_primebound=18481 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.eigenvalue_one_quarter_implies_artin[1768506] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.eigenvalue_one_quarter_implies_artin[1768506] > GaussianFoundations.Join.weilBound[133]
+
+Results.cusp_forms_equiv_irreducible_representations closure=1752665 using_seed=51915 using_primebound=18446 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.cusp_forms_equiv_irreducible_representations[1752665] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.cusp_forms_equiv_irreducible_representations[1752665] > GaussianFoundations.Join.weilBound[133]
+
+Results.functoriality_all_representations closure=1754676 using_seed=52175 using_primebound=18706 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.functoriality_all_representations[1754676] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.functoriality_all_representations[1754676] > GaussianFoundations.Join.weilBound[133]
+
+Results.galois_to_automorphic closure=1753030 using_seed=51821 using_primebound=18352 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.galois_to_automorphic[1753030] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.galois_to_automorphic[1753030] > GaussianFoundations.Join.weilBound[133]
+
+Results.riemann_hypothesis_automorphic_and_sato_tate closure=1753757 using_seed=52045 using_primebound=18576 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.riemann_hypothesis_automorphic_and_sato_tate[1753757] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.riemann_hypothesis_automorphic_and_sato_tate[1753757] > GaussianFoundations.Join.weilBound[133]
+
+Results.automorphic_to_galois closure=1761657 using_seed=52086 using_primebound=18617 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.automorphic_to_galois[1761657] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.automorphic_to_galois[1761657] > GaussianFoundations.Join.weilBound[133]
+
+Results.arithmetic_representations_de_rham closure=1764556 using_seed=51939 using_primebound=18470 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.arithmetic_representations_de_rham[1764556] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.arithmetic_representations_de_rham[1764556] > GaussianFoundations.Join.weilBound[133]
+
+Results.weight_monodromy_theorem closure=1764379 using_seed=51894 using_primebound=18425 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.weight_monodromy_theorem[1764379] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.weight_monodromy_theorem[1764379] > GaussianFoundations.Join.weilBound[133]
+
+Results.artin_type_implies_artin closure=1763232 using_seed=51894 using_primebound=18425 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.artin_type_implies_artin[1763232] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.artin_type_implies_artin[1763232] > GaussianFoundations.Join.weilBound[133]
+
+Results.weights_zero_one_iff_abelian_varieties closure=1844325 using_seed=52126 using_primebound=18627 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.weights_zero_one_iff_abelian_varieties[1844325] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.weights_zero_one_iff_abelian_varieties[1844325] > GaussianFoundations.Join.weilBound[133]
+
+Results.hasse_weil_smooth_proper closure=1766005 using_seed=51885 using_primebound=18416 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.hasse_weil_smooth_proper[1766005] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.hasse_weil_smooth_proper[1766005] > GaussianFoundations.Join.weilBound[133]
+
+Results.section_conjecture_theorem closure=2211676 using_seed=52180 using_primebound=18681 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.section_conjecture_theorem[2211676] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.section_conjecture_theorem[2211676] > GaussianFoundations.Join.weilBound[132]
+
+Results.p_curvature_theorem closure=214116 using_seed=387 using_primebound=197 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.p_curvature_theorem[214116] > PCurvatureTheory.grothendieck[145592] > PCurvatureTheory.Units.grothendieck[132902] > PCurvatureTheory.Hull.theoremK[84251] > GaussianFoundations.Seed.claim[3618]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.p_curvature_theorem[214116] > PCurvatureTheory.grothendieck[145592] > PCurvatureTheory.Units.grothendieck[132902] > PCurvatureTheory.Hull.theoremK[84251] > GaussianFoundations.Join.weilBound[158]
+
+Results.ramanujan closure=1767792 using_seed=51939 using_primebound=18470 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.ramanujan[1767792] > Results.ramanujan_selberg[1705268] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.ramanujan[1767792] > Results.ramanujan_selberg[1705268] > GaussianFoundations.Join.weilBound[133]
+
+Results.riemannForMotives closure=1772446 using_seed=51949 using_primebound=18480 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.riemannForMotives[1772446] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.riemannForMotives[1772446] > GaussianFoundations.Join.weilBound[133]
+
+Results.automorphyOfMotives closure=1770624 using_seed=51900 using_primebound=18431 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.automorphyOfMotives[1770624] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.automorphyOfMotives[1770624] > GaussianFoundations.Join.weilBound[133]
+
+Results.grandRiemann closure=1767246 using_seed=52168 using_primebound=18699 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.grandRiemann[1767246] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.grandRiemann[1767246] > GaussianFoundations.Join.weilBound[133]
+
+Results.eigenvalueOneQuarter closure=1768867 using_seed=51954 using_primebound=18485 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.eigenvalueOneQuarter[1768867] > GaussianFoundations.Seed.claim[323]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.eigenvalueOneQuarter[1768867] > GaussianFoundations.Join.weilBound[133]
+
+Results.points_are_zeros_definition closure=163270 using_seed=31 using_primebound=24 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.points_are_zeros_definition[163270] > GaussianFoundations.Points.main[98326] > GaussianFoundations.Seed.claim[3713]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.points_are_zeros_definition[163270] > GaussianFoundations.Points.main[98326] > GaussianFoundations.Join.weilBound[170]
+
+Results.shtukas_definition closure=221906 using_seed=838 using_primebound=505 | seed reachable after cutting: RH+primebound=1 first_world=1 first_world+maass=0
+  must pass to reach GaussianFoundations.Seed.claim: > Results.shtukas_definition[221906] > GaussianFoundations.Seed.claim[3652]
+  must pass to reach GaussianFoundations.Join.weilBound: > Results.shtukas_definition[221906] > AbelianMotives.shtukas[107830] > GaussianFoundations.Join.weilBound[139]
+
+Results.periodRings closure=67206 using_seed=0 using_primebound=0 NO SEED
+
+Results.arthurForm closure=197008 using_seed=0 using_primebound=0 NO SEED
+
+Results.genericTempered closure=196844 using_seed=0 using_primebound=0 NO SEED

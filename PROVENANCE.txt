@@ -1,0 +1,12 @@
+gln commit      9924a353b78b2920c20fdf585ae0e302d6206451
+gln source tree  67b01c7c25b2ab0d38bded4db7c131a31dd541ce
+Challenge.lean sha256 7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d
+December release (AndrewVSutherland/alpoge-anon-claude) commit d4095ece07abc1a29b3b774a14932f72dc158b13
+lsernau/grh-lean commit 72fead102f663d5c7a407964a13dc0cf9d977207
+Lean v4.34.1 (5045d0056413266e57c625dcd7c365b10e377c52)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+zstd v1.5.7
+export downloaded 2026-12-29; compressed 12186304173 bytes; lines 1714615667
+sha256 (.zst, computed here and equal to published)  257599ce1ff67123c6f83d8e811325f8a4a8e78fc0b979e37ea6f631adcb9594
+sha256 (uncompressed, as published; NOT recomputed here) c3072ccce91fe4e6e9cd4019a5508ec39d721cca6058f24f0f20f2fb586dc5c7
+leanprover-community/riemann-hypothesis commit cd181234705059a5719c24808d66945e79a23cab

@@ -1,0 +1,33 @@
+compared 828 {'T': 629, 'D': 199} edges 45513 | identical 828 different 0 | compiled but not in the export (unused by Results) 402
+no mismatches
+
+Compiled modules compared:
+GaussianModel.Foundations.ArtinReciprocity.HerbrandQuotient
+GaussianModel.Foundations.ArtinReciprocity.Signs
+GaussianModel.Foundations.Categories.LimitCategory.FormalCokernels
+GaussianModel.Foundations.ChargedBits.LexicographicMaximum
+GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ModerateNumbers
+GaussianModel.Foundations.CostComplexityMeasures.Defs
+GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs
+GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FunctionalExistence
+GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ZeroOneArrays
+GaussianModel.Foundations.Cube.Centre.LatticeBuilding
+GaussianModel.Foundations.Cube.Height.Defs
+GaussianModel.Foundations.Cube.RankSpaces.Basic
+GaussianModel.Foundations.Cube.Volumes.ConvexDuality
+GaussianModel.Foundations.Cube.Volumes.RiemannSums
+GaussianModel.Foundations.Flag.Tails
+GaussianModel.Foundations.Hecke.CompactDual
+GaussianModel.Foundations.Hecke.LFunctions.ExponentialGrowth
+GaussianModel.Foundations.Hecke.LFunctions.RapidDecay
+GaussianModel.Foundations.Hecke.Residues
+GaussianModel.Foundations.Ideles.Basic
+GaussianModel.Foundations.Places.Kakutani.Defs
+GaussianModel.Foundations.PlanarCrossing.Defs
+GaussianModel.Foundations.PlanarCrossing.SortingNetworks.BatcherBitonic
+GaussianModel.Foundations.Sites.Binomial
+GaussianModel.Foundations.Slopes.ConvexAnalysis
+GaussianModel.Foundations.Statement.Category
+GaussianModel.Foundations.Statement.HeckeRiemannHypothesis
+GaussianModel.Foundations.Theta.Marks.UniformFunctions
+GaussianModel.Foundations.Ultralimits.Diagonal

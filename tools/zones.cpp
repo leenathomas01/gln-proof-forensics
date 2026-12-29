@@ -1,0 +1,9 @@
+// zones: per top-level namespace, how many declarations transitively use the seed; plus big dominated subtrees for one result
+#include <bits/stdc++.h>
+using namespace std;typedef int32_t I;template<class T> vector<T> rd(const char*f){ifstream s(f,ios::binary|ios::ate);size_t n=s.tellg();vector<T>v(n/sizeof(T));s.seekg(0);s.read((char*)v.data(),n);return v;}
+int main(int c,char**a){auto O=rd<uint64_t>("off.bin");auto E=rd<I>("edges.bin");vector<string>nm;vector<char>kd;{ifstream f("dn.tsv");string l;while(getline(f,l)){kd.push_back(l[0]);size_t q=l.find('\t',2);nm.push_back(l.substr(2,q==string::npos?q:q-2));}}
+I N=nm.size(),seed=-1,r=-1;for(I i=0;i<N;i++){if(nm[i]=="GaussianFoundations.Seed.claim")seed=i;if(nm[i]==a[1])r=i;}
+vector<char>t(N,0),v(N,0);t[seed]=1;for(I i=0;i<N;i++)for(auto k=O[i];k<O[i+1];k++)t[i]|=t[E[k]];v[r]=1;vector<I>d(N,-1),z(N,0);d[r]=r;for(I i=r;i>=0;i--)if(d[i]>=0)for(auto k=O[i];k<O[i+1];k++){I j=E[k];if(j==i)continue;if(d[j]<0)d[j]=i;else{I x=d[j],y=i;while(x!=y){if(x<y)x=d[x];else y=d[y];}d[j]=x;}}
+map<string,array<long,2>>m;for(I i=0;i<=r;i++)if(d[i]>=0){z[i]++;if(i!=r)z[d[i]]+=z[i];string s=nm[i];if(s.rfind("_private.",0)==0){size_t p=s.find(".0.");if(p!=string::npos)s=s.substr(p+3);}s=s.substr(0,s.find('.'));m[s][0]++;m[s][1]+=t[i];}
+vector<pair<array<long,2>,string>>w;for(auto&x:m)w.push_back({x.second,x.first});sort(w.rbegin(),w.rend());for(int i=0;i<45&&i<(int)w.size();i++)printf("%8ld uses_seed %6ld  %s\n",w[i].first[0],w[i].first[1],w[i].second.c_str());
+vector<pair<I,I>>b;for(I i=0;i<=r;i++)if(d[i]>=0&&kd[i]=='T'&&z[i]>9000)b.push_back({z[i],i});sort(b.rbegin(),b.rend());puts("largest theorem-dominated subtrees:");for(int i=0;i<30&&i<(int)b.size();i++)printf("%8d %s%s\n",b[i].first,nm[b[i].second].c_str(),t[b[i].second]?" [uses seed]":"");}

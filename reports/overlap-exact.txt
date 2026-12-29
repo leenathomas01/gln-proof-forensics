@@ -1,0 +1,39 @@
+aac distinct long lines 1668010
+sernau distinct long lines 231059
+lcrh distinct long lines 172983
+AnabelianGeometry                             files  42847 identical     36 longlines  1419184 aac   0.3% sernau  0.00% lcrh  0.00%
+ArtinConjecture                               files  24666 identical     17 longlines  1023125 aac   0.1% sernau  0.00% lcrh  0.00%
+Functoriality                                 files   6318 identical     30 longlines   866410 aac   0.2% sernau  0.01% lcrh  0.00%
+Reciprocity                                   files   5016 identical      8 longlines   550015 aac   0.2% sernau  0.00% lcrh  0.00%
+GaussianModel/FormsAsCovers                   files   5970 identical     10 longlines   370186 aac   0.0% sernau  0.00% lcrh  0.00%
+AlgebraicGeometry                             files   2747 identical      2 longlines   268891 aac   3.9% sernau  0.00% lcrh  0.00%
+AutomorphicForms                              files   7839 identical      1 longlines   216859 aac   0.2% sernau  0.00% lcrh  0.00%
+GaussianModel/SteinbergForms                  files   3274 identical     20 longlines   212792 aac   0.0% sernau  0.00% lcrh  0.00%
+AbcConjecture                                 files   5183 identical      8 longlines   209097 aac  19.4% sernau  0.00% lcrh  0.00%
+GaussianModel/RankTwo                         files   3303 identical     19 longlines   163854 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/SteinbergRankThree              files   3443 identical     52 longlines   146958 aac   0.0% sernau  0.00% lcrh  0.00%
+AbelianVarieties                              files   2470 identical     12 longlines   133017 aac   7.8% sernau  0.00% lcrh  0.00%
+GaussianModel/Foundations                     files   2161 identical     24 longlines   114623 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/AllRanks                        files   1204 identical      3 longlines    73142 aac   0.0% sernau  0.00% lcrh  0.00%
+Results                                       files   1742 identical      1 longlines    68678 aac   0.1% sernau  0.00% lcrh  0.00%
+Motives                                       files   1235 identical      3 longlines    61068 aac   0.2% sernau  0.00% lcrh  0.00%
+GaussianModel/Ramanujan                       files   1142 identical      5 longlines    55062 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/FiniteCovers                    files    990 identical      5 longlines    54858 aac   0.0% sernau  0.00% lcrh  0.00%
+ZilberPink                                    files    939 identical      0 longlines    52030 aac  27.2% sernau  0.00% lcrh  0.00%
+GaussianModel/MaassForms                      files    843 identical      7 longlines    44492 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/ArthurParameters                files    724 identical      1 longlines    43412 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/QuaternionForms                 files    874 identical    105 longlines    42603 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/Varieties                       files    576 identical      1 longlines    42456 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/RationalPoints                  files    759 identical     16 longlines    39567 aac   0.0% sernau  0.00% lcrh  0.00%
+ForMathlib                                    files    767 identical      2 longlines    29945 aac   0.4% sernau  0.00% lcrh  0.00%
+GaussianModel/Arakelov                        files    363 identical      0 longlines    26266 aac   0.0% sernau  0.00% lcrh  0.00%
+PCurvature                                    files    659 identical      4 longlines    25850 aac   0.1% sernau  0.00% lcrh  0.00%
+GaussianModel/Cohomology                      files    439 identical      9 longlines    21482 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/TensorProducts                  files    284 identical      2 longlines    17503 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/AbcAndZeta                      files    341 identical      0 longlines    16991 aac   0.0% sernau  0.00% lcrh  0.00%
+PadicHodgeTheory                              files    160 identical      0 longlines    11389 aac   0.5% sernau  0.04% lcrh  0.00%
+GaussianModel/LanglandsGroup                  files    192 identical      3 longlines     6403 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/Corollaries                     files     25 identical      0 longlines      726 aac   0.0% sernau  0.00% lcrh  0.00%
+GaussianModel/Signature.lean                  files      1 identical      0 longlines       87 aac   0.0% sernau  0.00% lcrh  0.00%
+{'files': 129496, 'n': 6429021, 'same': 406, 'aac': 84433, 'sernau': 138, 'lcrh': 67}
+[('ForMathlib/NumberTheory/SphericalFunctions/Theorems.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('ForMathlib/Algebra/Kronecker/Defs.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Results/All.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/LocalLanglands/GodementJacquet/Statement.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/AllWeights/AutomorphicForms/Transfers/Prerequisites.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/AllWeights/Assembly/MainTheorems/AllTransferTheorems.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/AllWeights/Assembly/MainTheorems/AllTheorems.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/AllWeights/Assembly/MainTheorems/AllTheoremsAndComplements.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/FontaineMazur/Cover/Divisor.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/FontaineMazur/WeilPairing/SmoothFunctions.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('Reciprocity/FontaineMazur/WeilPairing/NullDivisors.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean'), ('ArtinConjecture/GaloisFields/AutomorphicForms/Genericity/TwistLocal.lean', '13-abc-number-fields/src/P/AbcPolynomialMethod/AtomRules/FoundationsLemmas.lean')]

@@ -1,0 +1,57 @@
+skeletons aac 261731 sernau 10514
+AbcConjecture        n    32499 rename-proof match aac  94.1%  control   0.0%
+AbelianVarieties     n    35930 rename-proof match aac   8.5%  control   0.0%
+AlgebraicGeometry    n    14726 rename-proof match aac   0.9%  control   0.0%
+AnabelianGeometry    n   266210 rename-proof match aac   0.3%  control   0.0%
+ArtinConjecture      n   248815 rename-proof match aac   0.1%  control   0.0%
+AutomorphicForms     n    74368 rename-proof match aac   0.2%  control   0.0%
+ForMathlib           n     2533 rename-proof match aac   0.5%  control   0.0%
+Functoriality        n   173824 rename-proof match aac   0.4%  control   0.0%
+GaussianModel        n   539305 rename-proof match aac   0.0%  control   0.0%
+Motives              n    14647 rename-proof match aac   0.5%  control   0.0%
+PCurvature           n     6838 rename-proof match aac   0.1%  control   0.0%
+PadicHodgeTheory     n     1448 rename-proof match aac   0.2%  control   0.0%
+RHCHAIN              n     8551 rename-proof match aac   0.0%  control   0.0%
+Reciprocity          n   110026 rename-proof match aac   0.3%  control   0.0%
+Results              n    23023 rename-proof match aac   0.2%  control   0.0%
+ZilberPink           n     9111 rename-proof match aac  98.7%  control   0.0%
+
+## ZilberPink 4963
+ZilberPink/Modular/ModularTorusHeights/HeightLemmas.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/EllipticTranscendence/UnlikelyIntersections/SubmoduleField.lean 
+    v (∑ i : Fin d, r (Fin.castSucc i) * α ^ (i : ℕ)) ≤ (d : ℝ) * (⨆ i, v (r i)) * v α ^ (d - 1) := by
+ZilberPink/Siegel/HeightBound/EquationStatements.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/SiegelThetaBounds/ThetaCharacteristics/IsLeftIsTranscendenceBasis.lean 
+    (H : Subgroup G) [H.Normal] [H.FiniteIndex], (∀ a b x, π a = π b → π (x * a) = π (x * b)) →
+ZilberPink/Khovanskii/Hypersurfaces/Regular.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/EllipticTranscendence/PfaffianZeroCounting/AckMembershipElimMap.lean 
+    exact isClosed_iInter fun i => isClosed_iInter fun _ => isClosed_eq (continuous_apply i) continuous_const
+ZilberPink/Siegel/AxSchanuel/Lemmas/LogarithmicDerivative/SpanAlongArc.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/SiegelModularVarieties/EtaleCoordinates/HbasisSubmodule.lean 
+    rw [show (fun s => φ (f (a s))) = fun s => ∑ p, ∑ q, f (a s) p q * φ (Matrix.single p q 1) from
+ZilberPink/Khovanskii/Rolle/Rolle.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/EllipticTranscendence/PfaffianZeroCounting/DifferentiableSubringMap.lean 
+    (hpos : ∀ s ∈ Ico 0 b, G s = 0 → 0 < G' s) (h0 : G 0 = 0) (ht : t ∈ Ioo 0 b) : G t ≠ 0 := by
+ZilberPink/Siegel/ThetaNullArithmetic/Local/IntegralFunctions.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/SiegelModularVarieties/TangentSpaceHeights/SubringPadicAlgCl.lean 
+    have e2 : ∀ a, G.U' a ∈ G.K T ξ := fun a => IntermediateField.subset_adjoin _ _ (.inr ⟨a, rfl⟩)
+
+## AbcConjecture 14016
+AbcConjecture/NumberFields/CurveHeightBound/Lemmas/ResultantSize.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/NumberFieldHouses/EffectiveCurveHeights/Factorial.lean 
+    have h1 : max 1 x ≤ K * Real.exp L ^ e := max_le (one_le_mul_of_one_le_of_one_le hK1 hE) hx
+AbcConjecture/Foundations/HadamardValuedLattices/FiltrationDistance/PlaneMeasures.lean 
+   <-> 04-bombieri-lang-heights-hypersurfaces/src/P/Framework/SubmoduleSystems/L2Filtrations/ComapAlgebraMap.lean 
+    have low : ∀ q : ℚ, ω ∈ E q → ((q : ℝ) : EReal) ≤ Z ω := fun q hq => le_iSup_of_le q (by rw [ite_eq_left hq])
+AbcConjecture/NumberFields/Effective/Scale/Corner.lean 
+   <-> 04-bombieri-lang-heights-hypersurfaces/src/P/GaussianGeometryMethod/DependencyMatrices/DepMatrix.lean 
+    (Nat.floor_le (by positivity)).trans (mul_le_of_le_one_right hNpos.le (by exact_mod_cast ht b))
+AbcConjecture/Foundations/Places/FiberBounds/Contact/SingleDegreeLattices.lean 
+   <-> 04-bombieri-lang-heights-hypersurfaces/src/P/Framework/ArakelovDegreeBounds/FiltrationHeights/Shift.lean 
+    · rw [Finset.sum_eq_zero fun r _ => by rw [ite_eq_right (r.2.trans_le h).ne, mul_zero], sub_zero]
+AbcConjecture/Foundations/WittJets/LengthDimension/LevelDensity/Density.lean 
+   <-> 04-bombieri-lang-heights-hypersurfaces/src/P/AbcPolynomialMethod/WittCellGeometry/CharpolyIdentity.lean 
+    refine (hmp.measure_preimage (measurableSet_Ici (a := R)).nullMeasurableSet).le.trans (measure_mono ?_)
+AbcConjecture/NumberFields/AllDegrees/GeometryOfNumbers/BabaiNearestPlane.lean 
+   <-> 01-torsion-lang-silverman-shafarevich/src/P/AbcPolynomialMethod/AllDegreesAbc/UnivFilter.lean 
+    have heq : a • b i + w - (m • b i + x) = (w + (a - m) • (b i - v) - x) + (a - m) • v := by

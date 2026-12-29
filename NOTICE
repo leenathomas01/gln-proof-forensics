@@ -1,0 +1,23 @@
+Third-party material in this repository and its release files
+
+constantterm/gln (https://github.com/constantterm/gln), Apache License 2.0
+  Excerpts of Lean source in docs/seed-claim.md; sampled source lines in reports/;
+  declaration names and file paths in reports/ and in the released dependency graph.
+
+Alpöge–Anonymous–Claude Lean proofs, readable edition
+(https://github.com/AndrewVSutherland/alpoge-anon-claude), Apache License 2.0
+  Copyright 2026 Levent Alpöge (original source)
+  Copyright 2026 Andrew V. Sutherland (readable edition)
+  File paths and short sampled source lines in reports/.
+
+Lean 4 and Mathlib, Apache License 2.0
+  Declaration names in the released dependency graph.
+
+The dependency graph was computed from the proof export published by Andrew V. Sutherland:
+  Andrew V. Sutherland, Verification files for Lean proofs of Langlands reciprocity for GLn and
+  related results, Massachusetts Institute of Technology, 29 December 2026,
+  https://math.mit.edu/~drew/gln/
+That page states no licence for the export. The export itself is not redistributed here.
+
+A copy of the Apache License 2.0 is in LICENSES/Apache-2.0.txt.
+None of these authors or institutions has reviewed or endorsed this work.

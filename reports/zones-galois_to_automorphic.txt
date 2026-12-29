@@ -1,0 +1,76 @@
+  144012 uses_seed  14759  FormsAsCovers
+  114319 uses_seed      0  ArtinAllFields
+  109675 uses_seed      0  ArtinGaloisProofs
+   83781 uses_seed      0  ArtinSoluble
+   76984 uses_seed  32605  RankTwoForms
+   73058 uses_seed   1150  GeneralLinearForms
+   52943 uses_seed      0  FermatProofs
+   52306 uses_seed    276  GaussianFoundations
+   50663 uses_seed      0  FontaineMazurTheory
+   43804 uses_seed      0  ArtinAllFieldsProofs
+   36222 uses_seed    617  Grand
+   35622 uses_seed      1  RamanujanBound
+   25312 uses_seed      0  CategoryTheory
+   25042 uses_seed    995  FiniteCoverTheory
+   22583 uses_seed    183  GaussianVarieties
+   20619 uses_seed      0  ArtinGalois
+   20178 uses_seed     96  QuaternionForms
+   16995 uses_seed     53  Maass
+   14067 uses_seed      0  Classicality
+   13033 uses_seed      0  PhiModuleTheory
+   12467 uses_seed      0  FramedDeformation
+   12287 uses_seed      0  UnitaryBaseChange
+   11829 uses_seed      0  DeRhamReciprocity
+   11781 uses_seed      0  LocalHarmonicAnalysis
+   10785 uses_seed      0  WeightedShifting
+   10665 uses_seed      0  UnitaryWhittaker
+   10660 uses_seed      0  AlgebraicGeometry
+   10540 uses_seed    384  Arakelov
+   10283 uses_seed      0  TwistedTraceFormula
+   10196 uses_seed      3  GaussianCohomology
+   10195 uses_seed      0  ChangeOfWeight
+   10028 uses_seed      0  AutomorphicCohomology
+    9928 uses_seed      0  SemistableCompatibility
+    9071 uses_seed      0  UnitaryTraceFormula
+    8690 uses_seed      0  NearbyCycles
+    8671 uses_seed      0  RankinSelbergTheory
+    8550 uses_seed      0  IwahoriModel
+    8503 uses_seed      0  PolarisedDeformation
+    8289 uses_seed      0  PerfectRingCohomology
+    8267 uses_seed     54  GaussianTensorProducts
+    8216 uses_seed      0  MiddleDegreeVanishing
+    7959 uses_seed      0  CyclicBaseChange
+    7671 uses_seed      0  MeasureTheory
+    7301 uses_seed      0  UnitaryShimuraModels
+    7215 uses_seed      0  EtaleCohomologyTheory
+largest theorem-dominated subtrees:
+ 1753030 Results.galois_to_automorphic [uses seed]
+  628750 ArtinAllFields.EF.heads
+  383203 ArtinAllFields.EF.main_theorems_of_automorphyLifting_input
+   84935 ArtinAllFields.EF.input
+   77161 RankTwoForms.geometry [uses seed]
+   76773 ArtinAllFields.EF.ParallelLoci.Choice.critAt
+   45204 ArtinSoluble.L.middleAt
+   39037 ArtinAllFields.EF.ordinary
+   38455 DeRhamReciprocity.N.CrystallinePotDiagonalizableInputs.vaMain
+   38454 ModularityOverCMFields.Final.main
+   38318 ModularityOverCMFields.Final.ends
+   38239 ModularityOverCMFields.main_theorems_of_comparison
+   30931 FormsAsCovers.Summit.Main.pieces [uses seed]
+   28076 ModularityOverCMFields.endsOfVan
+   27227 ArtinAllFields.Top.isReal
+   25382 FormsAsCovers.Summit.Main.exists_assembled_tests [uses seed]
+   22147 MainClauses.ArithmeticGeometry.Field.inputs [uses seed]
+   21836 MainClauses.ArithmeticGeometry.Growth.families [uses seed]
+   21797 MainClauses.ArithmeticGeometry.Elliptic.result [uses seed]
+   20758 ReciprocityAssembly.a2all
+   20670 RamanujanBound.Main.ramanujan [uses seed]
+   20549 Classicality.End.allEnd
+   18466 RamanujanBound.localLaw
+   18440 RamanujanBound.Tube.Setup.genericTempered
+   17486 UnitaryVanishing.van_ofD
+   14924 ArtinAllFields.EF.EveryFieldAutomorphy.proportion
+   14667 GeneralLinearForms.MainStatements₂.theorem_and_complements_of_transfers [uses seed]
+   12442 FormsAsCovers.Summit.Main.exists_choices_le [uses seed]
+   11523 RankTwoForms.Integers.reduces [uses seed]
+   11196 ArtinAllFields.Top.partIII

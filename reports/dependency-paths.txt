@@ -1,0 +1,70 @@
+
+ p_curvature_theorem -> RH:
+    Results.p_curvature_theorem
+    PCurvatureTheory.grothendieck
+    PCurvatureTheory.Units.grothendieck
+    PCurvatureTheory.Hull.theoremK
+    PCurvatureTheory.Hull.wordsOne
+    PCurvatureTheory.Hull.Infinity.Graded.near
+    PCurvatureTheory.Hull.Infinity.Graded.of_descends
+    PCurvatureTheory.Hull.Infinity.Graded.deep
+    PCurvatureTheory.Hull.Infinity.exists_typical
+    Arakelov.Places.ae_periods
+    Arakelov.Places.exists_agree
+    QuaternionForms.OpsIn.PresentsCover.arithmetic
+    QuaternionForms.Cone.riemann
+    GaussianFoundations.Main.riemann
+
+ section_conjecture_theorem -> RH:
+    Results.section_conjecture_theorem
+    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lawWithoutRamification
+    MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.purity_and_riemann_hypothesis
+    MainClauses.IntegralRep.main
+    MainClauses.IntegralRep.adicFamilyCompletion_holds
+    FiniteCoverTheory.Main.setting
+    FiniteCoverTheory.Join.setting
+    LanglandsGroupTheory.Countable.instCountablyMany
+    LanglandsGroupTheory.Countable.countable_covers
+    LanglandsGroupTheory.Countable.instNonemptyCrossings
+    GaussianFoundations.Main.riemann
+
+ galois_to_automorphic -> RH:
+    Results.galois_to_automorphic
+    SectionsAndComplements.Close.Gs.automorphy
+    SectionsAndComplements.Close.Gs.st_realise
+    MainClauses.ArithmeticGeometry.Model.inputs
+    Collection.Top.langlandsGroup
+    GeneralLinearForms.Langlands.completedLFunctionComparison_of_transfers
+    GeneralLinearForms.Langlands.langlandsGroup
+    GeneralLinearForms.Langlands.tied
+    GeneralLinearForms.Local.s_usual
+    FiniteCoverTheory.Infinity.exists_arithmetic
+    GaussianFoundations.Motives.GaloisCurveConstruction.exists_spectrum
+    GaussianFoundations.Main.riemann
+
+section -> inherited diagonal
+    Results.section_conjecture_theorem
+    MainClauses.AnabelianReciprocity.ProP.proPLawAtEveryPrime
+    MainClauses.AnabelianReciprocity.ProP.Two.inputs
+    HeightLimitLattices.coreGen
+    HeightLimitLattices.base
+    AbcFoundations.Diagonal.noRingIdentity
+    AbcFoundations.Diagonal.diagonal
+users of diagonal ['AbcFoundations.Diagonal.noRingIdentity']
+direct users of Main.riemann ['GaussianFoundations.Motives.Conductors.Matches.setting', 'Automorphic.Tower.exists_frobenius', 'Automorphic.Tower.exists_weil', 'RankTwoForms.Square.arith', 'GaussianFoundations.Curve.Arithmetic.primeCrossings', 'RankTwoForms.Square.eventually_hasReference', 'RankTwoForms.Square.exists_zeros', 'RankTwoForms.Square.marginsBoundedOnTests_square', 'GaussianFoundations.Motives.GaloisCurveConstruction.exists_spectrum', 'Maass.Legs.Frozen.instRiemann_gaussianModel', 'LanglandsGroupTheory.Countable.instNonemptyCrossings', 'LanglandsGroupTheory.Countable.Crossings.tame_comp', 'GaussianFoundations.Curve.Arithmetic.moderate', 'GaussianFoundations.Motives.GaloisCurveConstruction.Spread.energy_eq', 'GaussianFoundations.Motives.Conductors.instAllPrimesOfLocalCrossings', 'GaussianFoundations.Motives.Conductors.instStrips', 'GaussianFoundations.SlidingFunctions.Curves.exists_sharp', 'GaussianFoundations.SlidingFunctions.Curves.exists_lFunctions', 'QuaternionForms.Global.Export.Crossing.Pair.excAt_eq_zero', 'QuaternionForms.Cone.riemann']
+direct users of weilBound 20 [('GaussianFoundations.Integers.instCurveTheory', None), ('GaussianFoundations.Main.riemann', 'GaussianModel/Foundations/RiemannHypothesisAndCodes.lean'), ('GaussianFoundations.Motives.GaloisCurveConstruction.likely_hasLength', 'GaussianModel/Foundations/Motives/GaloisCurves/ArithmeticCurve.lean'), ('GaussianFoundations.Main.hecke', 'GaussianModel/Foundations/RiemannHypothesisAndCodes.lean'), ('RankTwoForms.Square.Closure.square._proof_8', 'GaussianModel/RankTwo/Square/NormalClosure/Graphs.lean'), ('GaussianFoundations.Moduli.SpecZ.zeros', 'GaussianModel/Foundations/Moduli/Integers/Smooth.lean'), ('RankTwoForms.Integers.Pascal.nonempty_tangents', 'GaussianModel/RankTwo/SecondReduction/PascalLine/TangentLine/Main.lean'), ('LanglandsGroupTheory.Primes.arith', 'GaussianModel/LanglandsGroup/PrimeDivisors/DivisorsOnCover.lean'), ('SteinbergRankThree.Decomposition.ae_periods', 'GaussianModel/SteinbergRankThree/Shimura/DecompositionGroups/InducedEulerFactors.lean'), ('SteinbergRankThree.Decomposition.integral_ind', 'GaussianModel/SteinbergRankThree/Shimura/DecompositionGroups/InducedEulerFactors.lean'), ('SteinbergRankThree.Decomposition.mem_support', 'GaussianModel/SteinbergRankThree/Shimura/DecompositionGroups/InducedEulerFactors.lean'), ('LanglandsGroupTheory.Motivic.decomposes_periods', 'GaussianModel/LanglandsGroup/AutomorphicForms/Motives/PrimeLabelsAgree.lean'), ('QuaternionForms.Global.Export.Triangle.fits', 'GaussianModel/QuaternionForms/GlobalCurve/Cover/Triangle/TriangleRule.lean'), ('GaussianFoundations.Main.hecke_ideles', 'GaussianModel/Foundations/RiemannHypothesisAndCodes.lean'), ('GaussianVarieties.nonempty_ground', 'GaussianModel/Varieties/Pascal/Existence.lean'), ('AbelianMotives.BaseExistence₄.exists_curve', 'Motives/AbelianVarieties/BaseExistence/ExtensionWithZones.lean'), ('PCurvatureTheory.Hull.exists_ground_of_arith', 'PCurvature/Hull/Unit/Main.lean'), ('GaussianFoundations.Curve.Arithmetic.spectral', 'GaussianModel/RationalPoints/Curves/LFunctionOrders.lean'), ('GaussianFoundations.Integers.Realisation.orders', 'GaussianModel/RationalPoints/Curves/LFunctionOrders.lean'), ('GaussianFoundations.Points.order_completedZeta_eq_zero', 'GaussianModel/RationalPoints/Curves/LFunctionOrders.lean')]
+users of first world 301 ['GaussianFoundations.Motives.Split.instGaussianBits', 'Maass.Legs.exists_cover_ge', 'Maass.Legs.hasBasis_covers', 'Maass.Legs.exists_isClosure', 'GaussianFoundations.Join.weilBound', 'Maass.Legs.eventually_mem_covers', 'Maass.Legs.eventually_fieldOf_le', 'RayClassTheory.group_spec', 'Maass.Legs.Square.Family.exists_finite', 'Maass.Legs.Square.Family.dist_period', 'Maass.Legs.Square.small_inertia', 'RayClassTheory.fixed_eq_of_most']
+RH GaussianModel decls 17590
+Seed.claim                               own closure   2910  used only via it   2889
+instFirstChargedBitModelsExist           own closure   6272  used only via it   5274
+instHasLimits                            own closure   1183  used only via it      0
+RiemannRochFamily.instRiemannRoch        own closure   3234  used only via it   1186
+instCurvesHaveGraphs                     own closure   4380  used only via it   1687
+codesGiveCurves                          own closure   4411  used only via it   1301
+codesGiveWeil                            own closure   3240  used only via it    346
+Curve.weilInequality                     own closure   2806  used only via it    333
+Theta.weilBound                          own closure   4659  used only via it   1490
+RiemannRochFamily.instRiemannRoch uses seed: False
+instCurvesHaveGraphs uses seed: False
+instHasLimits uses seed: False
+codesGiveWeil uses seed: False
