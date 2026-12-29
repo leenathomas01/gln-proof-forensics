@@ -72,6 +72,8 @@ Details: [methodology](docs/methodology.md) · [findings, with declaration names
 
 Download from [release v0.1.0](https://github.com/leenathomas01/gln-proof-forensics/releases/tag/v0.1.0):
 
+If these links return 404, the release has not been published yet.
+
 | File | Size | SHA-256 |
 |---|---|---|
 | [gln-dependency-graph.tar](https://github.com/leenathomas01/gln-proof-forensics/releases/download/v0.1.0/gln-dependency-graph.tar) | 154 MB | `564bc1dae8526eff15cf2af63336f0d175245f4923b937a9504a7ca6af735431` |
